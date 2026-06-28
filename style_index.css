@@ -1,0 +1,146 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: #1a1a1a;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    line-height: 1.6;
+}
+
+ul{
+    list-style: none;
+    gap: 50px;
+    display: flex;
+}
+
+nav{
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.logo{
+    font-size: 24px;
+    color: white;
+    font-weight: bold;
+}
+
+.hero{
+    height: 80vh;
+    background-image: url('img/hero-back5.png');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1{
+    margin-bottom: 20px;
+    font-size: 48px;
+}
+.hero p{
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.hero-btn{
+    background-color: transparent;
+    border: 2px solid #ffffff;
+    transition: 0.3s;
+    padding: 10px 20px;
+    display: inline-block;
+    font-weight: bold;
+    border-radius: 4px;
+    color: #ffffff;
+}
+
+.hero-btn:hover{
+    border: 2px solid #00a896;;
+    background-color: #00a896;
+    color: rgb(255, 255, 255);
+}
+
+.opisanie{
+    background-color: #1a1a1a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 30vh;
+}
+
+.opisanie-content{
+    width: 700px;
+}
+.opisanie-content h2{
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+.opisanie-content p{
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #3498db;
+}
+
+.projects{
+    background-color: #1a1a1a;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.projects-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)) ;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 30px;
+}
+
+.projects-card{
+    color: #1a1a1a;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    padding: 20px;
+}
+
+.projects-card:hover{
+    transform: translateY(-5px) ;
+}
+
+.card-img img{
+    height: 300px;
+    width: 100%;
+}
+
+.projects-container h2{
+    margin-bottom: 30px;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #2c3e50;
+    color: #fff;
+    margin-top: 50px;
+}
+
