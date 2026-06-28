@@ -1,0 +1,133 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: #1a1a1a;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    line-height: 1.6;
+}
+
+ul{
+    list-style: none;
+    gap: 50px;
+    display: flex;
+}
+
+nav{
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.logo{
+    font-size: 24px;
+    color: white;
+    font-weight: bold;
+}
+.hero{
+    height: 80vh;
+    background-image: url('img/hero-back5.png');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1{
+    margin-bottom: 20px;
+    font-size: 48px;
+}
+.hero p{
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.hero-btn{
+    background-color: transparent;
+    border: 2px solid #ffffff;
+    transition: 0.3s;
+    padding: 10px 20px;
+    display: inline-block;
+    font-weight: bold;
+    border-radius: 4px;
+    color: #ffffff;
+}
+
+.hero-btn:hover{
+    border: 2px solid #00a896;;
+    background-color: #00a896;
+    color: rgb(255, 255, 255);
+}
+
+.services-section{
+    text-align:center;
+}
+.services-section h1{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.accordion {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.accordion-item {
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 10px;
+}
+
+.accordion-title {
+    display: block;
+    padding: 20px;
+    background: #f4f4f4;
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.accordion-title:hover {
+    background: #e0e0e0;
+}
+
+.accordion-content {
+    padding: 0 20px;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: all 0.3s ease-out;
+    line-height: 1.8;
+    color: #ffffff;
+}
+
+.accordion-content:target {
+    max-height: 500px;
+    opacity: 1;
+    padding: 20px;
+}
+
+nav a:hover {
+    color: #3498db;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #2c3e50;
+    color: #fff;
+    margin-top: 50px;
+}
