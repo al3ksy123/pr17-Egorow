@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style_contacts.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Vertex Architects</div>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">О бюро</a></li>
+            <li><a href="projects.html">Проекты</a></li>
+            <li><a href="services.html">Услуги</a></li>
+            <li><a href="porfolio.html">Портфолио</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+            <li><a href="blog.html">Блог</a></li>
+        </ul>
+    </nav>
+
+
+    <section class="hero">
+        <article class="hero-container">
+            <div class="hero-content">
+                <h1>Пространство будущего</h1>
+                <p>Создаем архитектуру, которая вдохновляет.</p>
+                <a href="services.html" class="hero-btn">Наши услуги</a>
+            </div>
+        </article>
+    </section>
+
+<section class="hero-section">
+        <div class="container">
+            <h1>Свяжитесь с нами</h1>
+            <p>Заполните форму или найдите нас на карте.</p>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="container">
+            
+            <!-- Основной ряд: форма слева, карта справа -->
+            <div class="contacts-grid">
+                
+                <!-- Форма обратной связи -->
+                <form class="contact-form">
+                    <h2 class="section-title">Напишите нам</h2>
+                    
+                    <div class="form-group">
+                        <label for="name">Ваше имя</label>
+                        <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="example@mail.ru" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Расскажите о вашем проекте..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Отправить</button>
+                </form>
+
+                <!-- Статичная карта (заглушка) -->
+                <div class="map-block">
+                    <h2 class="section-title">Где мы находимся</h2>
+                    <div class="static-map">
+                        <div class="map-placeholder">
+                            <img src="img/karta.webp" alt="Karta">
+                            <p>г.Москва, 2-я Парковая улица, 9</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Реквизиты (отдельный блок) -->
+            <div class="requisites-block">
+                <h2 class="section-title">Реквизиты</h2>
+                <div class="requisites-grid">
+                    <div class="requisite-item">
+                        <strong>ИНН:</strong>
+                        <span>7701234567</span>
+                    </div>
+                    <div class="requisite-item">
+                        <strong>КПП:</strong>
+                        <span>770101001</span>
+                    </div>
+                    <div class="requisite-item">
+                        <strong>ОГРН:</strong>
+                        <span>1127746500001</span>
+                    </div>
+                    <div class="requisite-item">
+                        <strong>Расчётный счёт:</strong>
+                        <span>40702810000000000001</span>
+                    </div>
+                    <div class="requisite-item">
+                        <strong>Банк:</strong>
+                        <span>АО «Банк Пример»</span>
+                    </div>
+                    <div class="requisite-item">
+                        <strong>БИК:</strong>
+                        <span>044525225</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Vertex Architects. Все права защищены.</p>
+    </footer>
+</body>
+</html>
